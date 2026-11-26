@@ -1,10 +1,11 @@
-import { projects } from '../data/content.js';
-import { shotFor } from '../lib/shots.js';
-import RevealText from '../components/RevealText.jsx';
-import Fade from '../components/Fade.jsx';
-import FloatCard from '../components/FloatCard.jsx';
+import { projects } from "../data/content.js";
+import { shotFor } from "../lib/shots.js";
+import RevealText from "../components/RevealText.jsx";
+import Fade from "../components/Fade.jsx";
+import FloatCard from "../components/FloatCard.jsx";
 
-const linkProps = (href) => (href && href !== '#' ? { target: '_blank', rel: 'noopener noreferrer' } : {});
+const linkProps = (href) =>
+  href && href !== "#" ? { target: "_blank", rel: "noopener noreferrer" } : {};
 
 export default function Projects() {
   return (
@@ -12,7 +13,11 @@ export default function Projects() {
       <RevealText text="Selected work" />
       {projects.map((p) => (
         <Fade className="proj" key={p.slug}>
-          <FloatCard label={`${p.title} screenshot`} src={shotFor(p.slug)} alt={`${p.title} screenshot`} />
+          <FloatCard
+            label={`${p.title} screenshot`}
+            src={p.image || shotFor(p.slug)}
+            alt={`${p.title} screenshot`}
+          />
           <div>
             <span className="n">{p.tag}</span>
             <h3>{p.title}</h3>
@@ -28,8 +33,12 @@ export default function Projects() {
               ))}
             </div>
             <div className="links">
-              <a href={p.live} {...linkProps(p.live)}>Live demo ↗</a>
-              <a href={p.repo} {...linkProps(p.repo)}>GitHub ↗</a>
+              <a href={p.live} {...linkProps(p.live)}>
+                Live demo ↗
+              </a>
+              <a href={p.repo} {...linkProps(p.repo)}>
+                GitHub ↗
+              </a>
             </div>
           </div>
         </Fade>

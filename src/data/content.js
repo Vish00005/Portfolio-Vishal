@@ -62,7 +62,9 @@ export const services = [
 // `slug` is also the screenshot file name: src/assets/projects/<slug>.png (or .jpg/.webp)
 export const projects = [
   {
-    slug: "delta-institute",
+    slug: "https://res.cloudinary.com/ddglanrrg/image/upload/v1793271474/logoparlor_phz69p.png",
+    image:
+      "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801292/project3_x4etrd.png",
     tag: "01 — MERN",
     title: "Delta Institute",
     summary:
@@ -78,6 +80,8 @@ export const projects = [
   },
   {
     slug: "ecobin",
+    image:
+      "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801379/project1_scujdq.png",
     tag: "02 — MERN + MAPS",
     title: "EcoBin",
     summary:
@@ -88,11 +92,13 @@ export const projects = [
       "Deployed on Vercel and Render",
     ],
     stack: ["React", "Node", "MongoDB", "Google Maps API"],
-    live: "https://e-waste-bin-management.onrender.com",
+    live: "https://ecobin-ewaste-management.vercel.app/",
     repo: "https://github.com/varadmnikam21/E-Waste-BIn-Management.git",
   },
   {
     slug: "pos-cafe",
+    image:
+      "https://res.cloudinary.com/ddglanrrg/image/upload/v1776086272/Screenshot_2026-04-13_at_6.47.00_PM_ttn1vb.png",
     tag: "03 — MERN + PAYMENTS",
     title: "POS Cafe",
     summary:
