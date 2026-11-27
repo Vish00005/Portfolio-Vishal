@@ -62,10 +62,27 @@ export const services = [
 // `slug` is also the screenshot file name: src/assets/projects/<slug>.png (or .jpg/.webp)
 export const projects = [
   {
+    slug: "pos-cafe",
+    image:
+      "https://res.cloudinary.com/ddglanrrg/image/upload/v1776086272/Screenshot_2026-04-13_at_6.47.00_PM_ttn1vb.png",
+    tag: "01 — MERN + PAYMENTS",
+    title: "POS Cafe",
+    summary:
+      "A point-of-sale system for cafes with fast billing and staff permissions.",
+    points: [
+      "Razorpay payment integration",
+      "Role-based access control",
+      "Deployed on Vercel and Render",
+    ],
+    stack: ["React", "Node", "MongoDB", "Razorpay"],
+    live: "https://pos-cafe-mocha.vercel.app",
+    repo: "https://github.com/Vish00005/POS-Cafe.git",
+  },
+  {
     slug: "https://res.cloudinary.com/ddglanrrg/image/upload/v1793271474/logoparlor_phz69p.png",
     image:
       "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801292/project3_x4etrd.png",
-    tag: "01 — MERN",
+    tag: "02 furniture — MERN",
     title: "Delta Institute",
     summary:
       "A tuition management system that replaces paperwork with one dashboard.",
@@ -82,7 +99,7 @@ export const projects = [
     slug: "ecobin",
     image:
       "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801379/project1_scujdq.png",
-    tag: "02 — MERN + MAPS",
+    tag: "03 — MERN + MAPS",
     title: "EcoBin",
     summary:
       "An e-waste bin management platform that helps people find and manage collection bins.",
@@ -94,23 +111,6 @@ export const projects = [
     stack: ["React", "Node", "MongoDB", "Google Maps API"],
     live: "https://ecobin-ewaste-management.vercel.app/",
     repo: "https://github.com/varadmnikam21/E-Waste-BIn-Management.git",
-  },
-  {
-    slug: "pos-cafe",
-    image:
-      "https://res.cloudinary.com/ddglanrrg/image/upload/v1776086272/Screenshot_2026-04-13_at_6.47.00_PM_ttn1vb.png",
-    tag: "03 — MERN + PAYMENTS",
-    title: "POS Cafe",
-    summary:
-      "A point-of-sale system for cafes with fast billing and staff permissions.",
-    points: [
-      "Razorpay payment integration",
-      "Role-based access control",
-      "Deployed on Vercel and Render",
-    ],
-    stack: ["React", "Node", "MongoDB", "Razorpay"],
-    live: "https://pos-cafe-mocha.vercel.app",
-    repo: "https://github.com/Vish00005/POS-Cafe.git",
   },
 ];
 
