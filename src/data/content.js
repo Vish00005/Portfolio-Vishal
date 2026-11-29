@@ -109,8 +109,8 @@ export const projects = [
       "Scalable stock operations and tracking",
     ],
     stack: ["MongoDB", "Express", "React", "Node", "Chart.js"],
-    live: "#",
-    repo: "#",
+    live: "https://core-inventory-six.vercel.app/login",
+    repo: "https://github.com/Vish00005/core-Inventory",
   },
 ];
 
