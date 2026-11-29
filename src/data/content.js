@@ -96,21 +96,21 @@ export const projects = [
     repo: "https://github.com/Vish00005/Tution-Management.git",
   },
   {
-    slug: "ecobin",
+    slug: "core-inventory",
     image:
       "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801379/project1_scujdq.png",
-    tag: "03 — MERN + MAPS",
-    title: "EcoBin",
+    tag: "03 — MERN + ANALYTICS",
+    title: "Core Inventory",
     summary:
-      "An e-waste bin management platform that helps people find and manage collection bins.",
+      "A full-stack MERN inventory management system with role-based access and interactive analytics.",
     points: [
-      "Bin locations on the Google Maps API",
-      "Role-based dashboards",
-      "Deployed on Vercel and Render",
+      "Role-based access for admins and managers",
+      "Interactive inventory trend charts with Chart.js",
+      "Scalable stock operations and tracking",
     ],
-    stack: ["React", "Node", "MongoDB", "Google Maps API"],
-    live: "https://ecobin-ewaste-management.vercel.app/",
-    repo: "https://github.com/varadmnikam21/E-Waste-BIn-Management.git",
+    stack: ["MongoDB", "Express", "React", "Node", "Chart.js"],
+    live: "#",
+    repo: "#",
   },
 ];
 
