@@ -98,7 +98,7 @@ export const projects = [
   {
     slug: "core-inventory",
     image:
-      "https://res.cloudinary.com/ddglanrrg/image/upload/v1774801379/project1_scujdq.png",
+      "https://res.cloudinary.com/ddglanrrg/image/upload/v1775137350/Screenshot_2026-04-02_at_7.11.29_PM_agy9wp.png",
     tag: "03 — MERN + ANALYTICS",
     title: "Core Inventory",
     summary:
