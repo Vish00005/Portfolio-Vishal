@@ -39,7 +39,7 @@ export const marquee = [
 
 export const stats = [
   { n: 8.52, d: 2, label: "CGPA" },
-  { n: 2, d: 0, label: "Internships" },
+  { n: 1, d: 0, label: "Internships" },
   { n: 6, d: 0, label: "Deployed MERN apps" },
   { n: 2, d: 0, label: "Hackathon finals" },
 ];
